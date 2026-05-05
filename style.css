@@ -1,0 +1,63 @@
+body {
+  background: #cbb6cf;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 90%;
+  margin: 50px auto;
+  padding: 40px;
+  background: #eee;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.box {
+  background: #8e5ea2;
+  height: 150px;
+  border-radius: 8px;
+  display: flex;
+  padding: 10px;
+  gap: 8px;
+}
+
+.box span {
+  width: 30px;
+  height: 30px;
+  background: orange;
+  border-radius: 6px;
+}
+
+/* Variantlar */
+.row {
+  flex-direction: row;
+}
+
+.column {
+  flex-direction: column;
+}
+
+.wrap {
+  flex-wrap: wrap;
+}
+
+.space {
+  justify-content: space-between;
+}
+
+.center {
+  justify-content: center;
+}
+
+.end {
+  justify-content: flex-end;
+}
+
+.bottom {
+  align-items: flex-end;
+}
+
+.middle {
+  align-items: center;
+}
